@@ -1,6 +1,6 @@
 # docs-openfans
 
-Public documentation for **openfans** ([openfans.fun](https://openfans.fun)), the 18+ creator platform of Grupo Open.
+Public documentation for **openfans** ([openfans.run](https://openfans.run)), the 18+ creator platform of Grupo Open.
 
 ## Documentation Sections
 - `help/` — Product help guides (`pt-PT` and `en`), including:
