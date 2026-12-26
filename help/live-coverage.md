@@ -1,14 +1,16 @@
-# Staff coverage
+# Moderator cover (staff)
 
-In the staff area, open **Coverage**. Moderators can save weekly hours, dated availability and breaks. The planner prepares suggestions for planned lives automatically. Operations can add or cancel planned demand.
+A live starts only with a moderator on duty. In the staff area, open **Moderator cover**.
 
-- **Proposed ◇**: a suggestion. Review dates, time zone, hours and stream count, then accept or decline.
-- **Reserved ▣**: an accepted future commitment. It does not mean someone is present.
-- **On shift ●**: the moderator explicitly selected Start and the current shift is valid.
-- **Gap ⚠**: demand still needs eligible staff. Replacements always need their own acceptance.
+**Moderators**
+- Under **My hours**, save the weekly hours, extra dates and days away when you can look after lives. Check them again at least every 90 days, or you stop getting shifts.
+- You are offered shifts that fit your hours. Accept or decline each one. A shift you declined is not offered to you again.
+- **Accepting is not being on duty.** Press **Start** when the shift begins, at the latest 15 minutes after its start. A shift nobody started is marked "Not started" and its time is offered to others.
+- Where an AI service is set up, **Describe your hours** can fill in the form from a short text. Check it, then save.
 
-Start is available from the scheduled start for fifteen minutes. A reservation never starts a shift automatically. Cancelling one commitment does not end a shift serving other sessions. Existing live approval and safety controls remain in charge.
+**Operations**
+- Use **Expect a live** to say when lives are expected and how many. You can call it off later.
+- **Times without a moderator** lists what is still open, with the reasons.
+- Booked video calls are not counted. Enter them by hand if they need cover.
 
-Use **My hours** to enter availability. Dictation fills a draft only. Where approved assistance is available, a short instruction or plain-text schedule file can fill draft hours for review. Image/PDF reading is not supported. Manual input works when assistance is unavailable.
-
-This release is an implementation with synthetic verification, not evidence of deployed or staffed coverage.
+The plan is made again every minute. If it stops, the page says that it may be out of date. Nothing here approves or starts a live; the live rules still decide that.

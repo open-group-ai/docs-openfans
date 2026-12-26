@@ -1,15 +1,6 @@
-# Uploads
+# Uploads: several files at once
 
-Pending review. Not released.
-
-Select files to send them together. Uploads adjust to the connection and recover automatically
-while this tab stays open. Pause, continue, retry or cancel each file or the batch. After refreshing
-or leaving the page, choose files again. Files stay private and still need checks and review.
-
-The queue shows "Uploaded" only after the server confirms receipt. Open the existing item to
-see its checks and next action. A file that cannot continue offers a short reason and the
-available next action. No connection settings or chunk sizes to choose.
-
-Implementation and verification: [proposed change #48](https://github.com/My-Clone-AI/openfans/pull/48),
-`docs/features/adaptive-upload.md`.
-No deployment is included. Merge remains blocked by unresolved verification gates and the active development deployment webhook.
+- Pick up to 50 files together in the vault. They are sent side by side and each one shows its own progress.
+- Pause, resume, retry or cancel one file, or all of them.
+- After a dropped connection the upload goes on by itself while the page stays open. After reloading the page in the same tab, pick the same file again: it continues where it stopped.
+- A file counts as uploaded only when our server confirms it. It is still private and still goes through the checks and the review.
