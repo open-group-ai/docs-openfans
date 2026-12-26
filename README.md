@@ -10,7 +10,7 @@ Public documentation for **openfans** ([openfans.run](https://openfans.run)), th
   - [Pagamentos / Payments](help/pagamentos.md) & [Ganhos e pagamentos / Creator payouts](help/ganhos-e-pagamentos.md)
   - [Proteção de conteúdo / Content protection](help/protecao-de-conteudo.md), [Consentimento / Consent](help/consentimento.md) & [Denunciar / Report](help/denunciar.md)
   - [Direitos de autor / Copyright](help/direitos-de-autor.md) & [Copyright draft intake](copyright-intake.md)
-  - [Assistente de negócio / Business assistant](help/comandos.md) & [Several uploads at once](release-notes/adaptive-upload.md)
+  - [Assistente de negócio / Business assistant](help/comandos.md) & [Several uploads at once](release-notes/adaptive-upload.md) & [Video](help/video-auto.md)
   - Staff: [Moderator cover](help/live-coverage.md) & [Incident timeline](features/incident-timeline.md)
   - [Privacidade / Privacy](help/privacidade.md), [Mensagens / Messages](help/mensagens.md) & [Live](help/live.md)
 - [Policies (`policies/`)](policies/README.md) — Draft legal and safety policies pending formal legal review.
