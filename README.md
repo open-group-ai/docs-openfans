@@ -5,6 +5,7 @@ Public documentation for **openfans** ([openfans.run](https://openfans.run)), th
 ## Documentation Sections
 - `help/` — Product help guides (`pt-PT` and `en`), including:
   - [Conta / Account](help/conta.md) & [Verificação / Verification](help/verificacao.md)
+  - [Perguntas pagas / Paid questions](help/perguntas-pagas.md)
   - [Criadores / Creators](help/criadores.md), [Publicar / Publishing](help/publicar.md) & [Semana / Weekly planner](help/weekly-publishing-planner.md)
   - [Organizar o cofre / Organize the vault](help/smart-vault-filing.md) & [Shoot sheet](help/shoot-sheet.md)
   - [Pagamentos / Payments](help/pagamentos.md) & [Ganhos e pagamentos / Creator payouts](help/ganhos-e-pagamentos.md)
